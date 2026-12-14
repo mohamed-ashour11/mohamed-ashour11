@@ -41,3 +41,22 @@
 <p align="center">
   <b>✨ Learning Every Day | Building My Future in Tech ✨</b>
 </p>
+
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=mohamed-ashour11&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-ashour11&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+
+</div>
+
+<h2 align="center">🔥 Contribution Streak</h2>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=mohamed-ashour11&theme=tokyonight&hide_border=true"/>
+
+</div>
